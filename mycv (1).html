@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* VIEW TABLES BUTTON */
+        .view-tables-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+        .view-tables-btn a {
+            background-color: blue;
+            color: white;
+            padding: 10px 16px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .view-tables-btn a:hover {
+            background-color: darkblue;
+        }
+
+        .profile-card {
+            background: white;
+            width: 100%;
+            max-width: 700px;
+            margin: auto;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Header Section */
+        .header-section {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .profile-photo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 3px solid #333;
+            object-fit: cover;
+        }
+
+        .basic-info h1 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        .basic-info p {
+            margin: 4px 0;
+            color: #555;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid #333;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #f8f8f8;
+        }
+
+        /* Interests */
+        .interests {
+            margin-bottom: 20px;
+        }
+
+        /* Footer */
+        .footer-links {
+            border-top: 2px solid #333;
+            padding-top: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .link-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .link-item:hover {
+            color: #007bff;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 600px) {
+            .header-section {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile-photo {
+                width: 80px;
+                height: 80px;
+            }
+
+            .basic-info h1 {
+                font-size: 18px;
+            }
+
+            table {
+                font-size: 12px;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- VIEW TABLES BUTTON -->
+<div class="view-tables-btn">
+    <a href="my tables.html">VIEW TABLES</a>
+</div>
+
+<div class="profile-card">
+
+    <div class="header-section">
+        <img src="me.jpg" alt="Profile Photo" class="profile-photo">
+        <div class="basic-info">
+            <h1>Sunday Micheal</h1>
+            <p>Bachelor of Information Technology and Computing</p>
+            <p>2nd Year</p>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Year</th>
+                <th>School</th>
+                <th>Background</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2017-2020</td>
+                <td>ST Joseph College</td>
+                <td>Uganda Certificate of Education (UCE)</td>
+            </tr>
+            <tr>
+                <td>2022-2023</td>
+                <td>OLAN</td>
+                <td>Uganda Advanced Certificate of Education (UACE)</td>
+            </tr>
+            <tr>
+                <td>2024-Present</td>
+                <td>Kyambogo University</td>
+                <td>Bachelor of Information Technology and Computing</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="interests">
+        <h3>Interests + Hobbies</h3>
+        <p>Photography, Coding, Mountain Biking, and Chess.</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="https://facebook.com/santemikel" target="_blank" class="link-item">
+            <i class="fab fa-facebook"></i>
+            <span>@santemikel</span>
+        </a>
+
+        <a href="https://instagram.com/santemikel" target="_blank" class="link-item">
+            <i class="fab fa-instagram"></i>
+            <span>@santemikel</span>
+        </a>
+
+        <a href="https://twitter.com/santemikel26" target="_blank" class="link-item">
+            <i class="fab fa-x-twitter"></i>
+            <span>@santemikel26</span>
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
